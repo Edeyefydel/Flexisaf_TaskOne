@@ -1,7 +1,7 @@
-# 🚀 Spring Boot Setup with Maven
+# 📝 Task 1: Setup Spring Boot Application using Maven Build Tool
 
-This project demonstrates setting up a **Spring Boot application using Maven** as the build tool.  
-It includes a simple REST API endpoint to verify the setup.
+This repository contains **Task 1** for my backend internship.  
+The objective is to set up a **Spring Boot application** using **Maven** as the build tool and verify it with a simple REST API.
 
 ---
 
@@ -13,7 +13,7 @@ It includes a simple REST API endpoint to verify the setup.
 ---
 
 ## 🛠️ Tech Stack
-- **Java 17+**
+- **Java 21**
 - **Spring Boot**
 - **Maven**
 - **Tomcat (embedded)**
@@ -24,8 +24,8 @@ It includes a simple REST API endpoint to verify the setup.
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/your-username/springboot-maven-setup.git
-cd springboot-maven-setup
+git clone https://github.com/Edeyefydel/Flexisaf_TaskOne.git
+cd task1
 ```
 
 ### 2. Build & Run the app
@@ -36,17 +36,17 @@ mvn spring-boot:run
 ### 3. Test the endpoint
 Open your browser or Postman and visit:
 ```
-http://localhost:8080/hello
+http://localhost:8000/hello
 ```
 
 Expected Response:
 ```text
-Hello Springboot is working!
+Hello, Spring Boot is working!
 ```
 
 ---
 
 ## 📫 Author
 👤 **Edeye Emmanuel**
-# Library_management
-"# Flexisaf_TaskOne" 
+- Email: edeyefydel@gmail.com
+
